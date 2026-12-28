@@ -1,0 +1,6 @@
+* text=auto
+*.kicad_* text eol=lf
+*.step binary
+*.zip binary
+*.pdf binary
+*.png binary
