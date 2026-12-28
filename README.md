@@ -6,7 +6,7 @@ Bilgisayar ile USB cihazları arasında galvanik yalıtım sağlamak için tasar
 
 ![Kartın açılı görünümü](docs/kart_acili.png)
 
-> **Durum:** Kart henüz üretilmedi ve ölçülmedi. Buradaki değerler tasarımdan ya da entegrelerin datasheet'lerinden gelir; kartta ölçülmüş değerler değildir. Üretim dosyaları ve denetleyici yazılımı bu depoda yok.
+> **Durum:** Kart henüz üretilmedi ve ölçülmedi. Buradaki değerler tasarımdan ya da entegrelerin datasheet'lerinden gelir; kartta ölçülmüş değerler değildir. Üretim dosyaları [uretim/](uretim/) klasöründe. Denetleyici yazılımı bu depoda yok.
 
 [Şema (PDF)](docs/sema.pdf) · [Kart dosyası](isolatedeusbhub.kicad_pcb)
 
@@ -165,6 +165,7 @@ Portların 5 V'u denetleyicilerin yazılımıyla açılır. EN hatlarındaki 10 
 | `isolatedeusbhub.kicad_sym` | Projeye özel semboller |
 | `3d/` | USB-C konnektörlerin 3B modelleri |
 | `docs/` | Şema PDF'i ve görseller |
+| `uretim/` | Gerber, delik dosyaları, BOM, CPL ve üretim notları |
 
 ## Projeyi açma
 
