@@ -169,3 +169,9 @@ Portların 5 V'u denetleyicilerin yazılımıyla açılır. Programlama uçları
 ## Projeyi açma
 
 KiCad 10 ile `isolatedeusbhub.kicad_pro` dosyasını aç. Özel semboller ve USB-C modelleri proje klasöründen, geri kalanlar KiCad'in kendi kütüphanelerinden yüklenir.
+
+## Lisans
+
+Copyright (c) 2026 Tuna Eray Demirezen
+
+Bu tasarım [CERN-OHL-P-2.0](LICENSE) (CERN Open Hardware Licence Version 2 - Permissive) ile paylaşılmıştır. Tasarım olduğu gibi sunulur, hiçbir garanti verilmez. Lisans yalnızca bana ait tasarım dosyalarını kapsar; üreticilere ait 3D modeller, semboller ve footprint'ler kendi şartlarına tabidir. 3d/ klasöründeki USB-C konnektör modelleri bana ait değildir ve bu lisansın kapsamında değildir.
