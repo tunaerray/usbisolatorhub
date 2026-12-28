@@ -147,14 +147,14 @@ Bütün katmanlar üstten bakışla gösterilmiştir.
 |---|---|
 | 1 | İzole 3,3 V |
 | 2 | SWDIO |
-| 3 | RESET |
+| 3 | RESET: PC3'e bağlı; QFN28 kılıfta reset görevi yok. |
 | 4 | SWCLK |
 | 5 | GND2 |
 | 6 | Boş |
 
 </details>
 
-Portların 5 V'u denetleyicilerin yazılımıyla açılır. Programlama uçları izole taraftadır; bilgisayara bağlı bir programlayıcı takılırsa yalıtım devre dışı kalır.
+Portların 5 V'u denetleyicilerin yazılımıyla açılır. EN hatlarındaki 10 kΩ pull-down dirençler sayesinde denetleyici reset'teyken ya da yazılımsızken portlar kapalı kalacak şekilde tasarlandı. Programlama uçları izole taraftadır; bilgisayara bağlı bir programlayıcı takılırsa yalıtım devre dışı kalır.
 
 ## Klasörler
 
